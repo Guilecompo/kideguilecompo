@@ -146,13 +146,13 @@ const LandingPage = () => {
         {
           image: "/projects/design/coffee.png",
           title: "Coffee Shop Website Design",
-          subtitle: "Concept Design",
+          subtitle: "Client Design",
           techStack: ["Figma"],
         },
         {
           image: "/projects/design/adlacsonv2.png",
           title: "A.D Lacson lll V.2 Website Design",
-          subtitle: "Personal Design",
+          subtitle: "Client Design",
           techStack: ["Figma"],
         },
       ],
