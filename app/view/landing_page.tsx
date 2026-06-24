@@ -94,7 +94,7 @@ const LandingPage = () => {
         {
           image: "/projects/inventory.png",
           title: "Inventory Management System",
-          subtitle: "Personal Project",
+          subtitle: "Client Project",
           techStack: ["Next.js", "Shadcn UI", "Tailwind", "MySQL"],
         },
         {
