@@ -790,7 +790,7 @@ const LandingPage = () => {
 
                 <CardFooter className="relative z-40">
                   <a
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguile@example.com&su=Website%20Development%20Inquiry"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguilecompo03@gmail.com&su=Website%20Development%20Inquiry"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full"
@@ -827,7 +827,7 @@ const LandingPage = () => {
 
                 <CardFooter className="relative z-40">
                   <a
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguile@example.com&su=Mobile%20Development%20Inquiry"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguilecompo03@gmail.com&su=Mobile%20Development%20Inquiry"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full"
@@ -862,7 +862,7 @@ const LandingPage = () => {
 
                 <CardFooter className="relative z-40">
                   <a
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguile@example.com&su=Website%20Design%20Inquiry"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=kideguilecompo03@gmail.com&su=Website%20Design%20Inquiry"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full"
@@ -1006,7 +1006,7 @@ const LandingPage = () => {
                 <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4">
                   <p className="text-sm text-slate-400">Email</p>
                   <p className="font-medium text-white">
-                    kideguile@example.com
+                    kideguilecompo03@gmail.com
                   </p>
                 </div>
 
