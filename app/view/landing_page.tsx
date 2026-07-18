@@ -432,7 +432,7 @@ const LandingPage = () => {
 
               <div className="relative h-[400px] w-[360px] overflow-hidden rounded-3xl border border-slate-700 bg-slate-900/60 md:h-[500px] md:w-[400px]">
                 <img
-                  src="/image.jpg"
+                  src="/mee.jpg"
                   alt="Profile"
                   className="h-full w-full object-cover"
                 />
